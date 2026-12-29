@@ -1,0 +1,34 @@
+# Jonathan Stringer
+
+> Catalog Architecture, Master Data Governance, and AI-Assisted Operations Automation specialist based in Colorado (Remote US). 20+ years turning complex multi-unit operations into clean product data, scalable software workflows, and measurable cost accuracy.
+
+## Summary
+Jonathan Stringer pairs enterprise multi-unit operations and master data leadership ($40M annual program, 10,000+ SKU back-end database, 90+ regional configurations) with hands-on modern Linux, zero-trust networking, and AI-assisted workflow automation.
+
+## Experience Timeline
+- **Independent Technical & AI Workflow Architecture (Career Sabbatical)** | Feb 2022 – Present
+  - Designs modular, reusable AI skills, structured Git-backed Markdown knowledge bases, and deterministic QA/observability checks using agentic CLI tooling (Claude/Gemini ecosystems) and local GPU inference (Ollama, Whisper).
+  - Operates a hardened multi-host Linux/Windows infrastructure (Ubuntu, Proxmox VE, Tailscale zero-trust networking, private TLS reverse proxies) applying least-privilege access controls.
+- **Independent Consultant — Multi-Unit Catalog & Menu Architecture** | Sep 2019 – Jan 2022
+  - Delivered national product catalog and regional menu architecture for multi-unit clients, translating regional data, supplier programs, and margin targets into standardized SKU hierarchies.
+- **Manager of Beverage Operations — Craftworks Holdings (Old Chicago & Sister Brands)** | Aug 2014 – Sep 2019
+  - Directed a $40M multi-unit program across corporate and franchised locations, partnering with IT, POS, FP&A, supply chain, marketing, and training teams.
+  - Owned Master Data Management for a 10,000+ SKU back-end product database feeding digital menu boards, print menus, web, loyalty, and nutritional compliance across 90+ regional configurations.
+  - Architected the rotating-SKU operations system tying inventory, accounts payable (AP), POS, and pricing together—finishing under COGS budget two consecutive years.
+  - Partnered with SaaS vendors (DSI, Untappd for Business) to co-build and roll out digital menu-management software across 25+ new unit openings; managed an 11-person regional specialist team and 100+ supplier partnerships.
+- **Regional Operations Specialist & Bar Supervisor — Old Chicago Restaurants** | Nov 1999 – Jul 2014
+  - Managed purchasing, invoicing, inventory control, supply chain ordering, variance analysis, and regional promotional rollouts.
+
+## Core Competencies
+- **Catalog, MDM & PIM:** 10,000+ SKU catalog administration, naming conventions, category hierarchies, brand/supplier provenance, multi-variant configuration, data-quality standards.
+- **Operations & Procurement Systems:** Inventory/AP/POS workflow integration, vendor negotiations, SaaS requirements translation and rollout, documentation, and team enablement.
+- **AI Tooling & Technical Stack:** Modular AI skills & prompt/context guardrails (Claude, Gemini, local LLMs), deterministic QA scripts, Linux (Ubuntu), Proxmox VE, Tailscale, Git/GitHub, structured data modeling.
+
+## Target Roles & Preferences
+- **Target lanes:** Catalog / Master Data (MDM/PIM) Operations, Non-SWE AI Operations & Workflow Automation, Procurement / Data Operations contract or bridge roles.
+- **Work style:** Remote US (Colorado-based), async-friendly, strong fit for focused IC execution and cross-functional systems translation; alcohol-free industries/roles preferred.
+
+## Links
+- Portfolio: https://jonnymcbanjo.github.io/
+- GitHub: https://github.com/JonnyMcBanjo
+- Contact: mailto:jonathan.t.stringer@gmail.com
