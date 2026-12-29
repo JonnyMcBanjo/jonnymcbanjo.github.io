@@ -1,0 +1,21 @@
+# Structured AI summary: https://jonnymcbanjo.github.io/llms.txt
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://jonnymcbanjo.github.io/sitemap.xml
