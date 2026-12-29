@@ -1,6 +1,6 @@
 # Jonathan Stringer (Jonny Stringer)
 
-> Catalog Architecture, Master Data Governance (MDM/PIM), and AI-Assisted Operations Automation specialist based in Colorado & Chicago (Remote US · Open to Select Hybrid / Relocation). 20+ years turning complex multi-unit operations into clean product data, scalable software workflows, and measurable cost accuracy.
+> Catalog Architecture, Master Data Governance (MDM/PIM), and AI-Assisted Operations Automation specialist based in Colorado & Chicago (Remote US · Open to Select Hybrid / Relocation). Frontline-to-enterprise operator turning complex multi-unit operations into clean product data, scalable software workflows, and measurable cost accuracy.
 
 ## Summary
 Jonathan ("Jonny") Stringer pairs enterprise multi-unit operations and master data leadership ($40M annual program across 110+ locations, 10,000+ SKU back-end database, 90+ regional configurations) with hands-on modern Linux, zero-trust networking, and deterministic AI-assisted workflow automation.
@@ -9,28 +9,33 @@ Jonathan ("Jonny") Stringer pairs enterprise multi-unit operations and master da
 - **10,000+ SKU Master Catalog & Rotating-SKU Ops (Craftworks Holdings / Old Chicago & Sister Brands)**
   - Owned Master Data Management for a 10,000+ annual SKU product database serving 110+ corporate and franchised locations and 90+ regional menu/pricing configurations across digital menu boards, print menus, web, loyalty, and nutritional compliance.
   - Architected a unified rotating-SKU operating workflow tying inventory, accounts payable (AP), POS, and regional pricing together—finishing under COGS budget two consecutive years.
-  - Co-designed and rolled out digital menu-management SaaS workflows with vendors (DSI, Untappd for Business) across 25+ new unit openings, contributing to a +8% category sales lift across a 120-day, 10-location pilot.
+  - Co-built an internal corporate digital menu-management tool with DSI across 25+ new unit openings, and separately managed Untappd for Business digital menu feeds—driving a +8% category sales lift across participating locations in a 120-day, 10-location pilot.
 - **Zero-Trust Multi-Host AI Ops Mesh (Independent Technical Architecture)**
   - Operates a personal multi-host AI-ops environment connecting an Always-On Hub VM, daily Workstation, and Local GPU Worker over a Zero-Trust Tailscale Mesh with strict least-privilege boundaries.
   - Pairs agentic CLI skills and a Git-backed Markdown knowledge vault with deterministic Python validation, pre-commit secret scanning, a Read-Only Observability API, local LLM/transcription offload, and explicit human-in-the-loop approval gates.
 
 ## Experience Timeline
-- **Independent Technical & AI Workflow Architecture (Career Sabbatical)** | 2022 – Present
+- **Independent Technical & AI Workflow Architecture (Career Sabbatical)** | 2023 – Present
   - Designs modular, reusable AI skills, structured Git-backed Markdown knowledge systems, and deterministic QA/observability checks using agentic CLI tooling (Claude/Gemini ecosystems) and local GPU inference (Ollama, Whisper).
   - Operates a hardened multi-host Linux/Windows infrastructure (Ubuntu, Proxmox VE, Tailscale zero-trust networking, private TLS reverse proxies) applying least-privilege access controls.
-- **Independent Consultant — Multi-Unit Catalog & Menu Architecture** | 2019 – 2022
-  - Delivered national product catalog and regional menu architecture for multi-unit clients, translating regional data, supplier programs, and margin targets into standardized SKU hierarchies.
-- **Manager of Beverage Operations — Craftworks Holdings (Old Chicago & Sister Brands)** | 2014 – 2019
-  - Directed a $40M multi-unit program across 110+ corporate and franchised locations, partnering with IT, POS, FP&A, supply chain, marketing, and training teams.
+- **Independent Consultant — Multi-Unit Catalog & Menu Architecture** | 2020 – 2022
+  - Delivered regionalized beverage menu architecture and localized assortment strategy for multi-unit and independent hospitality clients (including MOD Pizza), translating regional market data, supplier programs, and margin targets into standardized SKU hierarchies.
+- **Manager of Beverage Operations — Craftworks Holdings (Old Chicago & Sister Brands)** | 2014 – 2020
+  - Directed a $40M multi-unit program across 110+ corporate and franchised locations, owning vendor funding and 3rd-party agency budgets while partnering with IT, POS, FP&A, supply chain, marketing, and training teams.
   - Owned Master Data Management for a 10,000+ annual SKU back-end product database feeding digital menu boards, print menus, web, loyalty, and nutritional compliance across 90+ regional configurations.
   - Architected the rotating-SKU operations system tying inventory, accounts payable (AP), POS, and pricing together—finishing under COGS budget two consecutive years.
-  - Partnered with SaaS vendors (DSI, Untappd for Business) to co-build and roll out digital menu-management software (+8% category sales lift across a 120-day, 10-location pilot) and supported 25+ new unit openings; managed an 11-person regional specialist team and 100+ supplier partnerships.
-- **Regional Operations Specialist & Bar Supervisor — Old Chicago Restaurants** | 1999 – 2014
+  - Co-built an internal corporate digital menu-management tool with DSI; separately managed Untappd for Business digital menu feeds (+8% category sales lift across participating locations in a 120-day, 10-location pilot); supported 25+ new unit openings, led an 11-person regional specialist team, and negotiated 100+ exclusive co-developed partner SKUs.
+- **Regional Beer Specialist & Bar Supervisor — Old Chicago Restaurants** | 1999 – 2014
   - Managed purchasing, invoicing, inventory control, supply chain ordering, variance analysis, training documentation, and regional promotional rollouts.
+
+## Credentials & Recognition
+- **Certified Cicerone®**
+- **2015 VIBE Award Winner** (Best Multi-Unit Beer Program) · **VIBE Advisory Council**
+- National conference speaker/panelist (VIBE, Brewbound Brewtalks, American Craft Beer Wholesalers Conference) · Supplier strategy advisor (New Belgium, Sierra Nevada, Left Hand)
 
 ## Systems Stack & Core Competencies
 - **Catalog, MDM & PIM:** 10,000+ SKU catalog administration, taxonomy & naming conventions, attribute governance, brand/supplier provenance, multi-variant regional configuration, QA & compliance standards.
-- **Operations & Procurement Systems:** Inventory/AP/POS workflow integration, COGS & variance control, SaaS requirements translation and vendor co-design (DSI, Untappd for Business), supplier negotiations (100+ partners), multi-unit rollouts (25+ openings), enablement & SOP documentation.
+- **Operations & Procurement Systems:** Inventory/AP/POS workflow integration, COGS & variance control, internal corporate menu SaaS co-build (DSI), digital menu feeds (Untappd for Business), 100+ exclusive co-developed partner SKUs & vendor funding, multi-unit rollouts (25+ openings), enablement & SOP documentation.
 - **AI Tooling & Agentic Workflows:** Modular AI skills & context engineering (Claude, Gemini, local LLMs via Ollama/Whisper), deterministic Python/shell validation, automated QA guardrails, human-in-the-loop approval flows.
 - **Infrastructure & Security:** Linux (Ubuntu), Proxmox VE, Tailscale zero-trust networking, private TLS reverse proxies, least-privilege Read-Only Observability APIs, Git/GitHub, pre-commit secret scanning.
 
@@ -39,10 +44,12 @@ Jonathan ("Jonny") Stringer pairs enterprise multi-unit operations and master da
 - `deterministic-ai-ops-guardrails` *(Up Next)* — Reference architecture pairing deterministic health checks, least-privilege read-only observability, secret scanning, and human-in-the-loop approvals with AI-assisted workflows.
 
 ## Target Roles & Preferences
-- **Target lanes:** Catalog / Master Data (MDM/PIM) Operations, Non-SWE AI Operations & Workflow Automation, Procurement / Data Operations contract or full-time roles.
+- **Target lanes:** Catalog / Master Data (MDM/PIM) Operations, Merchandising / Regulated-SKU Operations, Non-SWE AI Operations & Workflow Automation, Procurement / Data Operations — full-time, W2 contract, or project-based.
+- **Target verticals:** Regulated rotating-SKU verticals (healthcare/DME, CPG/foodservice, regulated retail, AgTech/horticulture, MRO).
 - **Work style:** Colorado & Chicago · Remote US · Open to Select Hybrid / Relocation — async-friendly, strong fit for focused IC execution and cross-functional systems translation; alcohol-free industries/roles preferred.
 
 ## Links
 - Portfolio: https://jonnymcbanjo.github.io/
+- LinkedIn: https://www.linkedin.com/in/stringerjonathan/
 - GitHub: https://github.com/JonnyMcBanjo
 - Contact: mailto:jonathan.t.stringer@gmail.com
